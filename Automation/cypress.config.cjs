@@ -1,0 +1,11 @@
+const { defineConfig } = require('cypress');
+
+module.exports = defineConfig({
+  e2e: {
+    baseUrl: 'http://localhost:5173',
+    supportFile: 'cypress/support/e2e.ts',
+    setupNodeEvents(on, config) {
+      // Node events or plugins go here
+    },
+  }
+});
